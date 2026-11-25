@@ -39,6 +39,7 @@ self.onmessage = async (e) => {
     case 'pause': {
       running = false;
       clearTimeout(timer);
+      stimOverride = null;
       break;
     }
     
@@ -76,6 +77,8 @@ self.onmessage = async (e) => {
     
     case 'reset': {
       if (!brain) break;
+      running = false;
+      clearTimeout(timer);
       stimOverride = null;
       brain._resetState();
       self.postMessage({ type: 'resetDone', payload: { t: 0 } });
