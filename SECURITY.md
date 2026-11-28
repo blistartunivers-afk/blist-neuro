@@ -62,3 +62,5 @@
 - All changes land via pull request with passing checks - no direct pushes to `main`
 - Dependencies and actions are pinned to immutable references (SHA)
 - Report suspicious activity through the channels above
+
+Private channel when enabled: [GitHub Security Advisories](https://github.com/blistartunivers-afk/blist-neuro/security/advisories/new).
