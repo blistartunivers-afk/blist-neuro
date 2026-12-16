@@ -4,7 +4,7 @@
 
 Curso interactivo y gratuito sobre el sistema nervioso humano — 11 módulos, diagramas SVG animados, cuestionarios con niveles de dificultad, progreso guardado en el navegador, y un asistente IA personal integrado para resolver dudas mientras estudiás.
 
-🔗 **En vivo:** https://blistartunivers-afk.github.io/blist-neuro/
+🔗 **En vivo:** https://blistartunivers-afk.github.io/blist-neuro/docs/course/
 
 ## ✨ Qué tiene
 
@@ -16,17 +16,17 @@ Curso interactivo y gratuito sobre el sistema nervioso humano — 11 módulos, d
 
 ## 🛠️ Stack
 
-Un solo archivo (`index.html`) — HTML + CSS + JS vanilla, sin build, sin dependencias externas más que Google Fonts y la API de Ollama Cloud (llamada directo desde el navegador del usuario). Pensado para servirse como página estática desde GitHub Pages.
+Un solo archivo (`docs/course/index.html`) — HTML + CSS + JS vanilla, sin build, sin dependencias externas más que Google Fonts y la API de Ollama Cloud (llamada directo desde el navegador del usuario). Pensado para servirse como página estática desde GitHub Pages.
 
 ## 🚀 Desarrollo
 
-Como es un único archivo estático, para editarlo alcanza con abrir `index.html` y modificarlo directamente. Para probar el asistente IA en local hace falta servirlo por `http`/`https` real:
+Como es un único archivo estático, para editarlo alcanza con abrir `docs/course/index.html` y modificarlo directamente. Para probar el asistente IA en local hace falta servirlo por `http`/`https` real:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Luego entra a `http://localhost:8000`. Abrirlo como `file://` puede bloquear las llamadas a la API de Ollama Cloud por política de origen.
+Luego entra a `http://localhost:8000/docs/course/`. Abrirlo como `file://` puede bloquear las llamadas a la API de Ollama Cloud por política de origen.
 
 ## ✅ Roadmap
 
